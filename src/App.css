@@ -1,0 +1,142 @@
+/* Utilitários mínimos — estilos principais estão em mobile-first.css */
+.text-muted    { color: var(--text-secondary); }
+.text-primary  { color: var(--text-primary); }
+.text-accent   { color: var(--accent); }
+
+.mb-s  { margin-bottom: 8px; }
+.mb-m  { margin-bottom: 16px; }
+.mb-l  { margin-bottom: 24px; }
+.mb-xl { margin-bottom: 32px; }
+
+code {
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 12px;
+  padding: 2px 6px;
+  background: var(--bg-active);
+  border-radius: 4px;
+  color: var(--text-link);
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+}
+
+.gap-m {
+  gap: 16px;
+}
+
+.gap-l {
+  gap: 24px;
+}
+
+/* === RESPONSIVE CONTAINER === */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 16px;
+  box-sizing: border-box;
+  
+  @media (min-width: 768px) {
+    padding: 0 24px;
+  }
+  
+  @media (min-width: 1024px) {
+    padding: 0 32px;
+  }
+}
+
+/* === HEADERS === */
+.header-section {
+  margin-bottom: 20px;
+  
+  @media (min-width: 768px) {
+    margin-bottom: 24px;
+  }
+}
+
+.header-section h1 {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  
+  @media (min-width: 768px) {
+    font-size: 20px;
+  }
+  
+  @media (min-width: 1024px) {
+    font-size: 22px;
+  }
+}
+
+.header-section p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-muted);
+  
+  @media (min-width: 768px) {
+    font-size: 14px;
+  }
+}
+
+/* === BADGE/TAGS === */
+.badge {
+  display: inline-flex;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid;
+  
+  &.badge-success {
+    background: rgba(34, 197, 94, 0.10);
+    color: var(--color-success);
+    border-color: rgba(34, 197, 94, 0.2);
+  }
+  
+  &.badge-warning {
+    background: rgba(245, 158, 11, 0.10);
+    color: var(--color-warning);
+    border-color: rgba(245, 158, 11, 0.2);
+  }
+  
+  &.badge-error {
+    background: rgba(239, 68, 68, 0.10);
+    color: var(--color-error);
+    border-color: rgba(239, 68, 68, 0.2);
+  }
+}
+
+/* === LINKS === */
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: opacity 0.15s;
+  
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+/* === SCROLLBAR === */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e2a3a;
+  border-radius: 4px;
+  
+  &:hover {
+    background: #2a3a4a;
+  }
+}
