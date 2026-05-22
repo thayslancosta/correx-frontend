@@ -5,8 +5,6 @@ Frontend desenvolvido em React como Fase 1 do projeto da disciplina.
 
 ## Link do repositorio
 
-Adicione aqui o link do GitHub depois de publicar:
-
 ```text
 https://github.com/thayslancosta/correx-frontend
 ```
